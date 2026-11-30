@@ -38,7 +38,7 @@
   **Workshop in Chicago.** NSF funded a 3 hour workshop on DeepEarth in Chicago for a "GeoAI for Sustainability" conference. 3 professors, 5 postdocs, and 2 PhD students contributed. See [_program_](https://i-guide.io/forum/forum-2025/workshops/).
 
 #### Changing the World
-[DeepEarth.ai](https://deepearth.ai) now simulates plant ecosystems across the United States with state-of-the-art accuracy. 
+[DeepEarth.ai](https://deepearth.ai) now offers on-demand 3D geospatial simulation of plant ecosystems across the United States. 
 
 #### Sponsors
 - **NASA** _Earth Science Division_ Commercial Satellite Data Acquisition Award 
