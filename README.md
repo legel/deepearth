@@ -1,6 +1,9 @@
 **DeepEarth** is a [_self-supervised_](https://en.wikipedia.org/wiki/Self-supervised_learning), [_multi-modal_](https://en.wikipedia.org/wiki/Multimodal_learning), [_spatio-temporal_](https://www.sciencedirect.com/topics/social-sciences/spatio-temporal-model) AI world model for the planet.
 
 #### News:
+- _December 9, 2026_  
+  **AGU talk.** The American Geophysical Union in San Francisco invited a presentation on accelerating agentic scientific discovery with DeepEarth. See [_details_](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2068087).
+
 - _November 3, 2026_  
   **SkyDeck award.** UC Berkeley awarded $1.3 million in resources (including $325k in Google + Microsoft computing) to a new DeepEarth company. See [_incubator_](https://skydeck.berkeley.edu/).
 
