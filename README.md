@@ -2,7 +2,7 @@
 
 #### News:
 - _December 9, 2026_  
-  **AGU talk.** The American Geophysical Union in San Francisco invited a presentation on accelerating agentic scientific discovery with DeepEarth. See [_abstract_](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2068087), [_slides_](http://deepearth.ai/agu).
+  **AGU talk.** The American Geophysical Union in San Francisco invited a presentation on accelerating agentic scientific discovery with DeepEarth. See [_presentation_](http://deepearth.ai/agu).
 
 - _November 3, 2026_  
   **SkyDeck award.** UC Berkeley awarded $1.3 million in resources (including $325k in Google + Microsoft computing) to a new DeepEarth company. See [_incubator_](https://skydeck.berkeley.edu/).
